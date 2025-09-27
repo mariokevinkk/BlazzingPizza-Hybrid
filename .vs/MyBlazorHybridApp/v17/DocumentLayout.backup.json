@@ -1,0 +1,901 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\2025\\MARIO\\BlazzingPizza\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\pages\\pizza.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\pages\\pizza.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\services\\specialsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\services\\specialsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1DB8598-3385-4620-8E13-25CAF342935C}|MyBlazorHybridApp\\MyBlazorHybridApp.Web\\MyBlazorHybridApp.Web.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1DB8598-3385-4620-8E13-25CAF342935C}|MyBlazorHybridApp\\MyBlazorHybridApp.Web\\MyBlazorHybridApp.Web.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10C95CD2-A940-45EE-BF78-63FD919DA2B9}|MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10C95CD2-A940-45EE-BF78-63FD919DA2B9}|MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\models\\pizza.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\models\\pizza.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\services\\orderstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\services\\orderstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\pages\\pizzas.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\pages\\pizzas.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\models\\pizzaspecial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\models\\pizzaspecial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\data\\pizzaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\data\\pizzaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\data\\pizzastorecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\data\\pizzastorecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\pages\\menu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\pages\\menu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\data\\pizza.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\data\\pizza.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1DB8598-3385-4620-8E13-25CAF342935C}|MyBlazorHybridApp\\MyBlazorHybridApp.Web\\MyBlazorHybridApp.Web.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F1DB8598-3385-4620-8E13-25CAF342935C}|MyBlazorHybridApp\\MyBlazorHybridApp.Web\\MyBlazorHybridApp.Web.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1DB8598-3385-4620-8E13-25CAF342935C}|MyBlazorHybridApp\\MyBlazorHybridApp.Web\\MyBlazorHybridApp.Web.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.web\\myblazorhybridapp.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F1DB8598-3385-4620-8E13-25CAF342935C}|MyBlazorHybridApp\\MyBlazorHybridApp.Web\\MyBlazorHybridApp.Web.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.web\\myblazorhybridapp.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A88CBDD7-57FF-46AB-A166-6BFD02BCACEA}|MyBlazorHybridApp\\MyBlazorHybridApp.Web.Client\\MyBlazorHybridApp.Web.Client.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.web.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A88CBDD7-57FF-46AB-A166-6BFD02BCACEA}|MyBlazorHybridApp\\MyBlazorHybridApp.Web.Client\\MyBlazorHybridApp.Web.Client.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.web.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10C95CD2-A940-45EE-BF78-63FD919DA2B9}|MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{10C95CD2-A940-45EE-BF78-63FD919DA2B9}|MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10C95CD2-A940-45EE-BF78-63FD919DA2B9}|MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp\\wwwroot\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{10C95CD2-A940-45EE-BF78-63FD919DA2B9}|MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp\\wwwroot\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.305\\Sdks\\Microsoft.NET.Sdk.StaticWebAssets\\targets\\Microsoft.NET.Sdk.StaticWebAssets.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\wwwroot\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\wwwroot\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1DB8598-3385-4620-8E13-25CAF342935C}|MyBlazorHybridApp\\MyBlazorHybridApp.Web\\MyBlazorHybridApp.Web.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.web\\services\\formfactor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1DB8598-3385-4620-8E13-25CAF342935C}|MyBlazorHybridApp\\MyBlazorHybridApp.Web\\MyBlazorHybridApp.Web.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.web\\services\\formfactor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk-manifests\\9.0.100\\microsoft.net.workload.mono.toolchain.current\\9.0.9\\WorkloadManifest.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\controllers\\specialscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\controllers\\specialscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\myblazorhybridapp.shared.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\myblazorhybridapp.shared.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\pages\\calculator.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\pages\\calculator.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\models\\userinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\models\\userinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\models\\pizzatopping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\models\\pizzatopping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\models\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\models\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\models\\orderwithstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\models\\orderwithstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\pages\\todo.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\pages\\todo.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\wwwroot\\bootstrap\\bootstrap.min.css.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\wwwroot\\bootstrap\\bootstrap.min.css.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\wwwroot\\bootstrap\\bootstrap.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\wwwroot\\bootstrap\\bootstrap.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\wwwroot\\css\\font\\quicksand.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\wwwroot\\css\\font\\quicksand.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\models\\topping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\models\\topping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|e:\\2025\\mario\\blazzingpizza\\myblazorhybridapp\\myblazorhybridapp.shared\\models\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2874F4E-D035-483B-A3A9-D1EAE89F3F1B}|MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj|solutionrelative:myblazorhybridapp\\myblazorhybridapp.shared\\models\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MARIO\\Downloads\\mslearn-interact-with-data-blazor-web-apps-main\\mslearn-interact-with-data-blazor-web-apps-main\\Shared\\MainLayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\wwwroot\\app.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Pages\\_Host.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Pages\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Pages\\_Host.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\wwwroot\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\.csproj||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Controllers\\HomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\wwwroot\\css\\bootstrap\\bootstrap.min.css.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Controllers\\SpecialsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SpecialsService.cs",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Services\\SpecialsService.cs",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Services\\SpecialsService.cs",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Services\\SpecialsService.cs",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Services\\SpecialsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T09:32:55.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderState.cs",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Services\\OrderState.cs",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Services\\OrderState.cs",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Services\\OrderState.cs",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Services\\OrderState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T09:24:08.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Pizzas.razor",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Pages\\Pizzas.razor",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Pages\\Pizzas.razor",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Pages\\Pizzas.razor",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Pages\\Pizzas.razor",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-24T09:40:26.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Program.cs",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Program.cs",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Program.cs",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T15:37:51.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Menu.razor",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Pages\\Menu.razor",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Pages\\Menu.razor",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Pages\\Menu.razor",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Pages\\Menu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T15:02:04.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Data\\SeedData.cs",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Data\\SeedData.cs",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Data\\SeedData.cs",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Data\\SeedData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T06:21:30.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PizzaStoreContext.cs",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Data\\PizzaStoreContext.cs",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Data\\PizzaStoreContext.cs",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Data\\PizzaStoreContext.cs",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Data\\PizzaStoreContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T06:09:04.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Pizza.cs",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Data\\Pizza.cs",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Data\\Pizza.cs",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Data\\Pizza.cs",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Data\\Pizza.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwBQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T14:45:55.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Pizza.cs",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\Pizza.cs",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\Pizza.cs",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\Pizza.cs",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\Pizza.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAewBcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:16:55.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Layout\\NavMenu.razor",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-22T08:05:54.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp\\MauiProgram.cs",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp\\MauiProgram.cs",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp\\MauiProgram.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T14:55:26.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Pizza.razor",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Pages\\Pizza.razor",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Pages\\Pizza.razor",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Pages\\Pizza.razor",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Pages\\Pizza.razor",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAACQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-22T14:06:30.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PizzaService.cs",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Data\\PizzaService.cs",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Data\\PizzaService.cs",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Data\\PizzaService.cs",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Data\\PizzaService.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAADsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T14:46:32.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Properties\\launchSettings.json",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Properties\\launchSettings.json",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-24T09:19:04.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PizzaSpecial.cs",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\PizzaSpecial.cs",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\PizzaSpecial.cs",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\PizzaSpecial.cs",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\PizzaSpecial.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAYwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:15:50.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MyBlazorHybridApp.Web.csproj",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\MyBlazorHybridApp.Web.csproj",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Web\\MyBlazorHybridApp.Web.csproj",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\MyBlazorHybridApp.Web.csproj",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Web\\MyBlazorHybridApp.Web.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-24T04:46:54.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "index.html",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp\\wwwroot\\index.html",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp\\wwwroot\\index.html",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp\\wwwroot\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-09-23T05:41:46.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "_Host.cshtml.cs",
+              "DocumentMoniker": "E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Pages\\_Host.cshtml.cs",
+              "RelativeDocumentMoniker": "..\\..\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Pages\\_Host.cshtml.cs",
+              "ToolTip": "E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Pages\\_Host.cshtml.cs",
+              "RelativeToolTip": "..\\..\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Pages\\_Host.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T05:09:49.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "App.razor",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\App.razor",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\App.razor",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\App.razor",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-24T04:57:52.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Layout\\MainLayout.razor",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-22T13:09:32.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "app.css",
+              "DocumentMoniker": "E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Pages\\app.css",
+              "RelativeDocumentMoniker": "..\\..\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Pages\\app.css",
+              "ToolTip": "E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Pages\\app.css",
+              "RelativeToolTip": "..\\..\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Pages\\app.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-24T05:16:19.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "site.css",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\wwwroot\\css\\site.css",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAEYCAAAAAAAAAAAkwJ4CAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-22T13:46:34.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "_Host.cshtml",
+              "DocumentMoniker": "E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Pages\\_Host.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Pages\\_Host.cshtml",
+              "ToolTip": "E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Pages\\_Host.cshtml",
+              "RelativeToolTip": "..\\..\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Pages\\_Host.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-24T04:43:30.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "site.css",
+              "DocumentMoniker": "E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "..\\..\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\wwwroot\\css\\site.css",
+              "ToolTip": "E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "..\\..\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwCAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-24T07:02:53.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Web.Client\\Program.cs",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Web.Client\\Program.cs",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Web.Client\\Program.cs",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Web.Client\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T07:39:53.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Routes.razor",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Routes.razor",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Routes.razor",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Routes.razor",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Routes.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-24T07:58:45.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": ".csproj",
+              "DocumentMoniker": "E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\.csproj",
+              "RelativeDocumentMoniker": "..\\..\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\.csproj",
+              "ToolTip": "E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\.csproj",
+              "RelativeToolTip": "..\\..\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-24T08:06:13.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "app.cs",
+              "DocumentMoniker": "E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\wwwroot\\app.cs",
+              "RelativeDocumentMoniker": "..\\..\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\wwwroot\\app.cs",
+              "ToolTip": "E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\wwwroot\\app.cs",
+              "RelativeToolTip": "..\\..\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\wwwroot\\app.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T08:28:44.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "app.css",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp\\wwwroot\\app.css",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp\\wwwroot\\app.css",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp\\wwwroot\\app.css",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp\\wwwroot\\app.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-22T14:20:28.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Microsoft.NET.Sdk.StaticWebAssets.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.305\\Sdks\\Microsoft.NET.Sdk.StaticWebAssets\\targets\\Microsoft.NET.Sdk.StaticWebAssets.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.305\\Sdks\\Microsoft.NET.Sdk.StaticWebAssets\\targets\\Microsoft.NET.Sdk.StaticWebAssets.targets",
+              "ViewState": "AgIAAFgCAAAAAAAAAAArwGcCAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-09-24T07:41:34.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "app.css",
+              "DocumentMoniker": "E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\wwwroot\\app.css",
+              "RelativeDocumentMoniker": "..\\..\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\wwwroot\\app.css",
+              "ToolTip": "E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\wwwroot\\app.css",
+              "RelativeToolTip": "..\\..\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\wwwroot\\app.css",
+              "ViewState": "AgIAABcAAAAAAAAAAAAkwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-24T07:02:28.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": ".csproj",
+              "DocumentMoniker": "E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\.csproj",
+              "RelativeDocumentMoniker": "..\\..\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\.csproj",
+              "ToolTip": "E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\.csproj",
+              "RelativeToolTip": "..\\..\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-24T07:30:32.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "..\\..\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Controllers\\HomeController.cs",
+              "ToolTip": "E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "..\\..\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T16:02:22.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Home.razor",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Pages\\Home.razor",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Pages\\Home.razor",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-22T13:13:08.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "bootstrap.min.css.map",
+              "DocumentMoniker": "E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\wwwroot\\css\\bootstrap\\bootstrap.min.css.map",
+              "RelativeDocumentMoniker": "..\\..\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\wwwroot\\css\\bootstrap\\bootstrap.min.css.map",
+              "ToolTip": "E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\wwwroot\\css\\bootstrap\\bootstrap.min.css.map",
+              "RelativeToolTip": "..\\..\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\wwwroot\\css\\bootstrap\\bootstrap.min.css.map",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-24T07:03:27.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "SpecialsController.cs",
+              "DocumentMoniker": "E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Controllers\\SpecialsController.cs",
+              "RelativeDocumentMoniker": "..\\..\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Controllers\\SpecialsController.cs",
+              "ToolTip": "E:\\2025\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Controllers\\SpecialsController.cs",
+              "RelativeToolTip": "..\\..\\MyBlazorHybridApp\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Controllers\\SpecialsController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T15:38:46.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "app.css",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\wwwroot\\app.css",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\wwwroot\\app.css",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\wwwroot\\app.css",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\wwwroot\\app.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-22T14:04:00.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "FormFactor.cs",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Services\\FormFactor.cs",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Services\\FormFactor.cs",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Services\\FormFactor.cs",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Web\\Services\\FormFactor.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAqwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T04:59:43.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "WorkloadManifest.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk-manifests\\9.0.100\\microsoft.net.workload.mono.toolchain.current\\9.0.9\\WorkloadManifest.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk-manifests\\9.0.100\\microsoft.net.workload.mono.toolchain.current\\9.0.9\\WorkloadManifest.targets",
+              "ViewState": "AgIAALwAAAAAAAAAAAAawMwAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-09-24T05:32:23.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAFAHAAAAAAAAAAAawGEHAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-09-24T04:46:53.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "SpecialsController.cs",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Controllers\\SpecialsController.cs",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Controllers\\SpecialsController.cs",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Controllers\\SpecialsController.cs",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Controllers\\SpecialsController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T06:14:43.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Counter.razor",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Pages\\Counter.razor",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Pages\\Counter.razor",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Pages\\Counter.razor",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Pages\\Counter.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-22T07:53:38.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "MyBlazorHybridApp.Shared.csproj",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\MyBlazorHybridApp.Shared.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-22T14:01:56.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Calculator.razor",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Pages\\Calculator.razor",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Pages\\Calculator.razor",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Pages\\Calculator.razor",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Pages\\Calculator.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-22T08:03:41.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "OrderWithStatus.cs",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\OrderWithStatus.cs",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\OrderWithStatus.cs",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\OrderWithStatus.cs",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\OrderWithStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:17:58.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Todo.razor",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Pages\\Todo.razor",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Pages\\Todo.razor",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Pages\\Todo.razor",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Pages\\Todo.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-22T12:37:47.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "TodoItem.cs",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\TodoItem.cs",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\TodoItem.cs",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\TodoItem.cs",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\TodoItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T12:40:34.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "PizzaTopping.cs",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\PizzaTopping.cs",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\PizzaTopping.cs",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\PizzaTopping.cs",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\PizzaTopping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:18:09.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UserInfo.cs",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\UserInfo.cs",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\UserInfo.cs",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\UserInfo.cs",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\UserInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:18:19.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "quicksand.css",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\wwwroot\\css\\font\\quicksand.css",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\wwwroot\\css\\font\\quicksand.css",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\wwwroot\\css\\font\\quicksand.css",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\wwwroot\\css\\font\\quicksand.css",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAqwBsAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-22T13:48:30.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Topping.cs",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\Topping.cs",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\Topping.cs",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\Topping.cs",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\Topping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:18:15.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "bootstrap.min.css",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\wwwroot\\bootstrap\\bootstrap.min.css",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\wwwroot\\bootstrap\\bootstrap.min.css",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\wwwroot\\bootstrap\\bootstrap.min.css",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\wwwroot\\bootstrap\\bootstrap.min.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-22T14:17:10.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "bootstrap.min.css.map",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAACdBwAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-22T14:17:17.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Order.cs",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\Order.cs",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\Order.cs",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:17:39.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Address.cs",
+              "DocumentMoniker": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\Address.cs",
+              "RelativeDocumentMoniker": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\Address.cs",
+              "ToolTip": "E:\\2025\\MARIO\\BlazzingPizza\\MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\Address.cs",
+              "RelativeToolTip": "MyBlazorHybridApp\\MyBlazorHybridApp.Shared\\Models\\Address.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:17:51.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\MARIO\\Downloads\\mslearn-interact-with-data-blazor-web-apps-main\\mslearn-interact-with-data-blazor-web-apps-main\\Shared\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\MARIO\\Downloads\\mslearn-interact-with-data-blazor-web-apps-main\\mslearn-interact-with-data-blazor-web-apps-main\\Shared\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-22T13:08:49.573Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

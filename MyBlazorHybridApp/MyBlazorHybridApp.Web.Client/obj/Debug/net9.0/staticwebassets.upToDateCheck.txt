@@ -1,0 +1,4 @@
+wwwroot\appsettings.Development.json
+wwwroot\appsettings.json
+E:\2025\MARIO\BlazzingPizza\MyBlazorHybridApp\MyBlazorHybridApp.Web.Client\wwwroot\appsettings.Development.json
+E:\2025\MARIO\BlazzingPizza\MyBlazorHybridApp\MyBlazorHybridApp.Web.Client\wwwroot\appsettings.json

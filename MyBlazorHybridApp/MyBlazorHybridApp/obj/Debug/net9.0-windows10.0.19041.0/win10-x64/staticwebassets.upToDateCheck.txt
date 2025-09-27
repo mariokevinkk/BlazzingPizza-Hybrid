@@ -1,0 +1,4 @@
+wwwroot\app.css
+wwwroot\index.html
+E:\2025\MARIO\BlazzingPizza\MyBlazorHybridApp\MyBlazorHybridApp\wwwroot\index.html
+E:\2025\MARIO\BlazzingPizza\MyBlazorHybridApp\MyBlazorHybridApp\wwwroot\app.css
